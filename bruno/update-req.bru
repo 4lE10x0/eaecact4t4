@@ -1,0 +1,27 @@
+meta {
+  name: update-req
+  type: http
+  seq: 6
+}
+
+put {
+  url: https://chatsito.com.mx/api5/api/v1/subjects/2
+  body: json
+  auth: bearer
+}
+
+auth:bearer {
+  token: eyJhbGciOiJIUzM4NCJ9.eyJzdWIiOiJhbGV4aXMiLCJpYXQiOjE3ODQ1ODM1MjUsImV4cCI6MTc4NDY2OTkyNX0.8JUCy_MvRvlB1yaUbDzpx4B_lspE3h9dCdRdbwlLr2L-e2rKIF4USFFH3pm7iqhE
+}
+
+body:json {
+  {
+    "name":"programacion orientada a objetos",
+    "credits":5
+  }
+}
+
+settings {
+  encodeUrl: true
+  timeout: 0
+}

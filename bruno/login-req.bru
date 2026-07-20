@@ -1,0 +1,23 @@
+meta {
+  name: login-req
+  type: http
+  seq: 2
+}
+
+post {
+  url: https://chatsito.com.mx/api5/api/auth/login
+  body: json
+  auth: inherit
+}
+
+body:json {
+  {
+    "username":"alexis",
+    "password":"pass123"
+  }
+}
+
+settings {
+  encodeUrl: true
+  timeout: 0
+}
